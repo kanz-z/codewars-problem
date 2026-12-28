@@ -1,0 +1,1 @@
+const positiveSum = (arr) => arr.reduce((acc, x) => acc + ((x > 0) ? x : 0), 0)
