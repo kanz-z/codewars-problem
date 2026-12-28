@@ -1,0 +1,7 @@
+#include <string>
+using namespace std;
+​
+string sum_str(const string& a, const string& b) {
+    return to_string(stoi((a != "") ? a : "0") + stoi((b != "") ? b : "0"));
+}
+​
